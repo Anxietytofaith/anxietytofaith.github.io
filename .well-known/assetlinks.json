@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "io.github.anxietytofaith.twa", "sha256_cert_fingerprints": ["AC:9C:A9:59:53:5E:5F:88:92:D2:79:57:41:0C:FF:12:FC:77:7E:62:98:6B:F1:EA:00:21:91:6B:92:3C:AC:E3"]}}]
