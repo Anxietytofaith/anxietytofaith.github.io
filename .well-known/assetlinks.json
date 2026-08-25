@@ -1,1 +1,11 @@
-[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "io.github.anxietytofaith.twa", "sha256_cert_fingerprints": ["AC:9C:A9:59:53:5E:5F:88:92:D2:79:57:41:0C:FF:12:FC:77:7E:62:98:6B:F1:EA:00:21:91:6B:92:3C:AC:E3"]}}]
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.anxietytofaith.answersinfaith",
+    "sha256_cert_fingerprints": [
+      "44:5A:5E:09:3B:49:26:7F:D0:25:62:F0:79:BA:0D:DA:05:5D:5D:C2:1B:A6:C4:7A:BE:83:46:AA:BF:C3:E9:3B",
+      "04:03:1F:3B:C1:D6:39:A6:B9:E6:D2:B2:2D:58:DD:00:AA:00:29:DE:A9:50:09:E3:8E:57:DF:35:FD:DE:F2:B7"
+    ]
+  }
+}]
